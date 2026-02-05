@@ -38,7 +38,36 @@ header{
             color: black;
         }
     }
+
+    
 }
+@media  screen and (min-width: 769px) {
+    .icon-menu{
+        display: none;
+    }
+    
+}
+.icon-menu{
+    display: none;
+}
+@media screen and (max-width:768px) {
+    header{
+        padding: 10px 20px;
+        
+    }
+    .menu{
+        display: none;
+    }
+    .icon-menu{
+        display: block;
+        color: black;
+        font-size: 27px;
+    }
+    .icon{
+        display: none;
+    }
+}
+
 .slide{
     height: 600px;
     position: relative;
